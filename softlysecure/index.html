@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anxious to Secure: a 30-day workbook for calmer, safer love | Softly Secure</title>
+<meta name="description" content="A gentle, research-based 30-day workbook for women who overthink every text, fear being &quot;too much,&quot; and are ready for a calmer, steadier kind of love.">
+<meta name="theme-color" content="#FBF3EA">
+<meta property="og:type" content="product">
+<meta property="og:title" content="Anxious to Secure: A 30-Day Guide to Calmer, Safer Love">
+<meta property="og:description" content="A gentle, research-based 30-day workbook for women who overthink every text, fear being &quot;too much,&quot; and are ready for a calmer, steadier kind of love.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:site_name" content="Softly Secure">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/avatar.webp">
+<link rel="preload" href="assets/mockup.webp" as="image">
+<style>
+@font-face{font-family:'Fraunces';src:url(assets/fonts/Fraunces.woff) format('woff');font-style:normal;font-weight:100 900;font-display:swap}
+@font-face{font-family:'Nunito';src:url(assets/fonts/Nunito.woff) format('woff');font-style:normal;font-weight:200 1000;font-display:swap}
+:root{
+  --bg:#FBF3EA; --bg2:#F6E7DB; --card:#FFFAF5; --ink:#2E3250; --muted:#5B5F7A; --line:#EAD7C8;
+  --accent:#B4566A; --accent-ink:#fff; --accent2:#7A5C8E; --soft:#E8A598; --dark:#2E3250; --dark-ink:#FBF3EA;
+  --radius:22px; --btn-radius:999px; --h-weight:500; --h-track:-0.015em; --h-case:none; --shadow:0 18px 50px -24px rgba(46,50,80,.35);
+  --body-size:18px;
+  --head:'Fraunces', Georgia, serif; --body:'Nunito', system-ui, sans-serif;}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:var(--body-size);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:var(--h-weight);letter-spacing:var(--h-track);line-height:1.12;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(2.3rem,5vw,3.9rem)} h2{font-size:clamp(1.75rem,3.4vw,2.6rem)} h3{font-size:1.15rem}
+p{margin:0 0 1em;text-wrap:pretty}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.narrow{width:min(760px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:0 0 1rem}
+section{padding:clamp(64px,9vw,112px) 0}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--accent);color:var(--accent-ink);padding:8px 12px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* header */
+.header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:36px;height:36px;border-radius:50%}
+.brand b{font-family:var(--head);font-weight:600;font-size:1.05rem;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 30px;border-radius:var(--btn-radius);background:var(--accent);color:var(--accent-ink);font-family:var(--body);font-weight:800;font-size:1.02rem;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,filter .15s ease;box-shadow:var(--shadow)}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.07)}
+.btn.sm{white-space:nowrap;min-height:42px;padding:0 18px;font-size:.88rem!important;box-shadow:none}
+.btn .arr{transition:transform .15s}.btn:hover .arr{transform:translateX(3px)}
+/* hero */
+.hero{padding:clamp(48px,7vw,96px) 0 clamp(56px,8vw,104px)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.lede{font-size:1.18rem;color:var(--muted);max-width:36em}
+.lede strong{color:var(--ink)}
+.price{display:flex;align-items:baseline;gap:14px;margin:28px 0 18px;flex-wrap:wrap}
+.price .old{text-decoration:line-through;color:var(--muted);font-size:1.3rem}
+.price .new{font-family:var(--head);font-size:2.6rem;font-weight:600;line-height:1}
+.price .lbl{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.trust{font-size:.92rem;color:var(--muted);margin-top:16px;display:flex;align-items:center;gap:8px}
+.trust svg{flex:none}
+.meta{font-size:.88rem;color:var(--muted);margin-top:6px}
+.mock{overflow:hidden;box-shadow:var(--shadow);border-radius:var(--radius)}
+/* pain */
+.pains{list-style:none;padding:0;margin:28px 0 34px;display:grid;gap:14px}
+.pains li{display:grid;grid-template-columns:28px 1fr;gap:12px;font-size:1.12rem;align-items:start}
+.pains li:before{content:"";width:10px;height:10px;margin-top:.62em;border-radius:50%;background:var(--soft);justify-self:center}
+.after{font-size:1.15rem;padding-top:28px;border-top:1px solid var(--line)}
+/* chapters */
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.sec-head p{color:var(--muted);margin:0}
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);column-gap:48px}
+.chap{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.chap .num{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding-top:.3em}
+.chap h3{margin:0 0 .2em;font-size:1.15rem;text-transform:none;letter-spacing:0}
+.chap p{margin:0;color:var(--muted);font-size:.98rem}
+/* previews */
+.pages{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:8px}
+.pages figure{margin:0}
+.pages img{border-radius:6px;box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:auto}
+.pages figcaption{font-size:.9rem;color:var(--muted);margin-top:12px}
+.quote{margin:48px auto 0;max-width:720px;padding:34px 40px;border-radius:var(--radius)}
+.quote ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+/* outcomes */
+.outcomes{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;counter-reset:o}
+.outcomes div{padding:22px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:10px}
+.outcomes div:before{counter-increment:o;content:counter(o,decimal-leading-zero);font-family:var(--head);color:var(--accent);font-weight:600}
+.outcomes p{margin:0}
+.note{color:var(--muted);font-style:italic;margin-top:28px}
+/* fit */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:8px}
+.fit>div{padding:32px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+.fit ul{margin:0;padding-left:1.1em;display:grid;gap:10px}
+.fit h3{text-transform:none;letter-spacing:0;font-size:1.3rem}
+/* lead */
+.lead{border-radius:var(--radius);padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:220px 1fr;gap:48px;align-items:center}
+.lead img{border-radius:6px;box-shadow:var(--shadow);transform:rotate(-3deg)}
+.lead form{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.lead input{flex:1 1 240px;min-height:52px;padding:0 18px;border-radius:var(--btn-radius);border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:1rem}
+.lead small{display:block;margin-top:10px;color:var(--muted);font-size:.85rem}
+/* about */
+.about{display:grid;grid-template-columns:140px 1fr;gap:36px;align-items:start}
+.about img{width:140px;height:140px;border-radius:50%;box-shadow:var(--shadow)}
+.yt{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;color:var(--accent);border-bottom:2px solid currentColor;padding-bottom:2px}
+/* faq */
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:700;position:relative;font-size:1.08rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:6px;top:14px;font-size:1.6rem;color:var(--accent);font-weight:400;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-right:30px}
+details a{color:var(--accent)}
+/* guarantee */
+.guar{display:grid;grid-template-columns:96px 1fr;gap:28px;align-items:center;border:1px solid var(--line);border-radius:var(--radius);padding:36px;background:var(--card)}
+.seal{width:96px;height:96px;border-radius:50%;border:2px solid var(--accent);display:grid;place-items:center;text-align:center;font-family:var(--head);color:var(--accent);font-weight:700;line-height:1;font-size:1.7rem}
+.seal small{display:block;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;margin-top:4px}
+.guar h3{text-transform:none;letter-spacing:0;font-size:1.35rem}
+.guar p{margin:0;color:var(--muted)}
+/* final */
+.final{text-align:center}
+.final .wrap{display:grid;justify-items:center}
+.final img{width:min(260px,60vw);margin:0 auto 28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);border-radius:4px}
+.final .price{justify-content:center}
+.final .old,.final .lbl,.final .trust,.final .meta{color:inherit;opacity:.75}
+.final .trust{justify-content:center}
+.site-foot{padding:44px 0 56px;font-size:.88rem;color:var(--muted);border-top:1px solid var(--line)}
+.site-foot p{max-width:860px}
+.site-foot a{color:var(--accent)}
+.rule{display:none;width:60px;height:1px;background:var(--accent);margin:0 0 22px}
+@media (max-width:900px){
+ .hero .wrap,.sec-head,.lead,.fit{grid-template-columns:1fr}
+ .hero .wrap{gap:36px}.hero .mockcol{order:-1}
+ .chapters,.outcomes{grid-template-columns:1fr}
+ .pages{grid-template-columns:repeat(2,1fr)}
+ .lead img{width:180px;margin:auto}
+}
+@media (max-width:560px){
+ body{font-size:calc(var(--body-size) - 1px)}
+ .header .btn{padding:0 14px;font-size:.78rem!important;letter-spacing:.06em}.brand b{font-size:.92rem;overflow:hidden;text-overflow:ellipsis}
+ .t-stoa .brand b{font-size:.8rem}
+ .chap{grid-template-columns:1fr;gap:4px}
+ .about{grid-template-columns:1fr}.about img{width:104px;height:104px}
+ .guar{grid-template-columns:1fr;padding:26px}
+ .quote{padding:24px}
+ .btn{width:100%}.header .btn{width:auto}
+ .pages{gap:14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+  .hero{background:radial-gradient(1100px 500px at 85% 10%,#F3D9D0 0%,transparent 60%),radial-gradient(800px 400px at 0% 100%,#EFE4F3 0%,transparent 60%)}
+  h1 em,h2 em{font-style:italic;color:var(--accent)}
+  .eyebrow{color:var(--accent2)}
+  .sec-alt{background:var(--bg2)}
+  .chap .num{color:var(--accent)}
+  .mock{border-radius:28px}
+  .quote{background:#fff;border:1px solid var(--line)}
+  .final{background:var(--ink);color:var(--bg)}
+  .final .btn{background:var(--soft);color:var(--ink)}
+  .final .btn:hover{background:#F2BFB4}
+  .lead{background:linear-gradient(160deg,#F3DCD6,#E9E0F1)}
+ </style>
+</head>
+<body class="t-softly">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap">
+ <a class="brand" href="#top"><img src="assets/avatar.webp" alt="" width="36" height="36"><b>Softly Secure</b></a>
+ <a class="btn sm" href="https://pay.kiwify.com/9vM9vNq">Get the book</a>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+ <div>
+  <span class="rule"></span>
+  <p class="eyebrow">A 30-day workbook · ~100 pages</p>
+  <h1>Stop waiting by the phone. <em>Start feeling safe in love.</em></h1>
+  <p class="lede"><strong><em>Anxious to Secure</em></strong> is a gentle, research-based 30-day workbook for women who overthink every text, fear being "too much," and are ready for a calmer, steadier kind of love.</p>
+  <div class="price"><span class="old" aria-label="Regular price">$24</span><span class="new">$17</span><span class="lbl">launch price</span></div>
+  <a class="btn" href="https://pay.kiwify.com/9vM9vNq">Get the workbook: $17 <span class="arr" aria-hidden="true">&rarr;</span></a>
+  <p class="trust"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Instant PDF download · 30-day money-back guarantee</p>
+  <p class="meta">~100 pages · Printable journal pages and phrase cards included</p>
+ </div>
+ <div class="mockcol"><img src="assets/mockup.webp" width="1100" height="825" alt="Anxious to Secure ebook mockup" class=mock fetchpriority=high decoding="async"></div>
+</div></section>
+
+<section class="sec-alt" id="you"><div class="narrow">
+ <span class="rule"></span><p class="eyebrow">Is this you?</p>
+ <h2>Does this sound familiar?</h2>
+ <ul class="pains"><li>You&#x27;ve reread the same message ten times, trying to decode the tone.</li><li>You feel calm only when they reply, and the silence in between feels unbearable.</li><li>You apologize first, even when you&#x27;re not sure what you did.</li><li>You fall hardest for the people who keep you guessing.</li><li>You hide your needs so you won&#x27;t seem &quot;needy,&quot; then feel hurt when they go unmet.</li></ul>
+ <p class="after">If you nodded along, you're not broken, dramatic, or "too much." You may be experiencing <strong>attachment anxiety</strong>, a pattern your nervous system learned for good reasons. And it can change. Researchers even have a name for adults who grow into security later in life: <em>earned security</em>.</p>
+</div></section>
+
+<section id="inside"><div class="wrap">
+ <div class="sec-head"><div><span class="rule"></span><p class="eyebrow">Anxious to Secure</p><h2>What&#x27;s inside</h2></div><p>Every chapter ends with an exercise, journaling prompts and a checklist. Every psychology claim is cited, with links to the original research.</p></div>
+ <div class="chapters"><div class="chap"><span class="num">Chapter 1</span><div><h3>Why You Love the Way You Do</h3><p>Attachment theory, minus the jargon</p></div></div><div class="chap"><span class="num">Chapter 2</span><div><h3>Your Anxious Brain</h3><p>Protest behaviors and the nervous system</p></div></div><div class="chap"><span class="num">Chapter 3</span><div><h3>The Anxious-Avoidant Trap</h3><p>Why chaos feels like chemistry</p></div></div><div class="chap"><span class="num">Chapter 4</span><div><h3>Self-Soothing Before Texting</h3><p>The 10-Minute Rule + 7 grounding tools</p></div></div><div class="chap"><span class="num">Chapter 5</span><div><h3>Rewriting Core Beliefs</h3><p>&quot;I&#x27;m too much&quot; and &quot;I&#x27;ll be left&quot;</p></div></div><div class="chap"><span class="num">Chapter 6</span><div><h3>Communicating Needs Securely</h3><p>Scripts, repair phrases, the Four Horsemen</p></div></div><div class="chap"><span class="num">Chapter 7</span><div><h3>Choosing Secure Partners</h3><p>Green flags, red flags, dating checklist</p></div></div><div class="chap"><span class="num">Chapter 8</span><div><h3>Boundaries Without Guilt</h3></div></div><div class="chap"><span class="num">Chapter 9</span><div><h3>The 30-Day Plan</h3><p>Daily actions, journaling prompts, weekly check-ins, progress tracker</p></div></div><div class="chap"><span class="num">Chapter 10</span><div><h3>When to Get More Support</h3><p>Therapy options, directories, crisis resources</p></div></div><div class="chap"><span class="num">Bonuses</span><div><h3>Printables</h3><p>Daily journal page · 15 phrase cards for hard moments · full reference list</p></div></div></div>
+</div></section>
+
+<section class="sec-alt" id="preview"><div class="wrap">
+ <div class="sec-head"><div><span class="rule"></span><p class="eyebrow">Preview</p><h2>A peek inside</h2></div><p>Real pages from the PDF. Read on your phone, tablet or computer, or print at home.</p></div>
+ <div class="pages"><figure><img src="assets/page1.webp" width="520" height="673" alt="Interior page preview: Chapter openers that feel like a deep breath"  decoding="async"><figcaption>Chapter openers that feel like a deep breath</figcaption></figure><figure><img src="assets/page2.webp" width="520" height="673" alt="Interior page preview: The Pause Script, ready to print"  decoding="async"><figcaption>The Pause Script, ready to print</figcaption></figure><figure><img src="assets/page3.webp" width="520" height="673" alt="Interior page preview: The 30-day progress tracker"  decoding="async"><figcaption>The 30-day progress tracker</figcaption></figure><figure><img src="assets/page4.webp" width="520" height="673" alt="Interior page preview: Phrase cards for hard moments"  decoding="async"><figcaption>Phrase cards for hard moments</figcaption></figure></div>
+ <div class="quote"><h3>The Pause Script</h3><ul><li><b>Pause.</b> I notice my alarm is going off.</li><li><b>Name.</b> I'm feeling ______ because ______.</li><li><b>Breathe.</b> Six slow breaths, longer out than in.</li><li><b>Ground.</b> I'm here, and I'm safe right now.</li><li><b>Ask.</b> What do I need? What would a secure version of me do?</li><li><b>Choose.</b> Then I act, or I wait, on purpose.</li></ul></div>
+</div></section>
+
+<section id="outcomes"><div class="wrap">
+ <div class="sec-head"><div><span class="rule"></span><p class="eyebrow">Outcomes</p><h2>What you&#x27;ll be able to do after 30 days</h2></div><p></p></div>
+ <div class="outcomes"><div><p><strong>Pause before you panic-text,</strong> using the 10-Minute Rule and a simple Pause Script you can keep on your lock screen.</p></div><div><p><strong>Understand why you react the way you do,</strong> through attachment theory explained in plain language (Bowlby, Ainsworth, Hazan &amp; Shaver), without blaming yourself or anyone else.</p></div><div><p><strong>Spot the anxious-avoidant trap</strong> and stop mistaking an alarm for chemistry.</p></div><div><p><strong>Calm your body</strong> with breathing, grounding and self-soothing tools you can use at your desk or at 2 a.m.</p></div><div><p><strong>Question the old beliefs</strong> (&quot;I&#x27;m too much,&quot; &quot;Everyone leaves&quot;) with tools borrowed from cognitive therapy and self-compassion research.</p></div><div><p><strong>Say what you need clearly and kindly,</strong> with 8 ready-to-adapt scripts based on Gottman&#x27;s &quot;gentle start-up.&quot;</p></div><div><p><strong>Choose partners who can actually meet you,</strong> using a green-flag guide and a Secure Partner Checklist.</p></div><div><p><strong>Set boundaries without drowning in guilt,</strong> with the CLEAR method and real examples.</p></div></div>
+ <p class="note">No promises of overnight change. Just a clear, kind, practical path, one small step a day.</p>
+ <div class="fit" style="margin-top:56px">
+  <div><h3>This is for you if…</h3><ul><li>You&#x27;re single, dating, in a situationship or in a relationship, and anxiety keeps hijacking how you love.</li><li>You&#x27;ve heard about &quot;anxious attachment&quot; on TikTok or YouTube and want something deeper and more practical.</li><li>You like workbooks: small daily steps, prompts, checklists.</li><li>You want evidence-based ideas explained warmly, without judgment.</li></ul></div>
+  <div><h3>This is not for you if…</h3><ul><li>You're looking for tactics to make someone miss you, get an ex back, or "win" a relationship. This book doesn't teach manipulation.</li><li>You want a quick fix or guaranteed result. Real change takes practice.</li><li>You're in crisis or in an unsafe relationship. Please reach out to <strong>988</strong> or the <strong>National Domestic Violence Hotline (1-800-799-7233)</strong> first.</li><li>You need therapy. This workbook can complement professional care, but it can't replace it.</li></ul></div>
+ </div>
+ <p style="margin-top:40px"><a class="btn" href="https://pay.kiwify.com/9vM9vNq">Get the workbook: $17 <span class="arr" aria-hidden="true">&rarr;</span></a></p>
+</div></section>
+
+<section id="isca" style="padding-top:0"><div class="wrap"><div class="lead">
+ <img src="assets/lead.webp" width="440" height="569" alt="Attachment Style Quiz + 7-Day Calm Plan cover"  decoding="async">
+ <div>
+  <p class="eyebrow">Free · start here</p>
+  <h2>Attachment Style Quiz + 7-Day Calm Plan</h2>
+  <p>Not sure you have an anxious attachment style? Start with the free quiz and a gentle 7-day plan. It's a self-reflection tool, not a diagnosis.</p>
+  <!-- TODO: conectar ao Payhip / ferramenta de e-mail (substituir action) -->
+  <a class="btn" href="assets/free-guide.pdf" download>Send me the free quiz</a>
+  <small>Free PDF · instant download · no email needed.</small>
+ </div>
+</div></div></section>
+
+<section class="sec-alt" id="about"><div class="narrow about">
+ <img src="assets/avatar.webp" width="280" height="280" alt="Softly Secure channel logo"  decoding="async">
+ <div><p class="eyebrow">About the channel</p><h2>Made by Softly Secure</h2><p>Softly Secure is a channel about the psychology of relationships. The book draws on attachment research (Bowlby, Ainsworth, Hazan &amp; Shaver), Sue Johnson&#x27;s Emotionally Focused Therapy, John Gottman&#x27;s relationship research and Kristin Neff&#x27;s work on self-compassion. All sources are cited and linked. The text is original and was written with AI assistance, then reviewed by a person.</p>
+ <a class="yt" href="https://www.youtube.com/channel/UCUkmQNmu-uAmMQLk4WdnOjA" target="_blank" rel="noopener"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="22" height="16" rx="4" fill="currentColor"/><path d="M9 4.5v7l6-3.5z" fill="var(--bg)"/></svg>Watch Softly Secure on YouTube</a></div>
+</div></section>
+
+<section id="faq"><div class="narrow">
+ <span class="rule"></span><p class="eyebrow">Questions</p><h2>Frequently asked</h2>
+ <div style="margin-top:28px"><details><summary>Is this a physical book?</summary><p>No. It's a digital PDF (about 100 pages) that you can read on your phone, tablet or computer, or print. Journal pages and phrase cards are designed to print.</p></details><details><summary>I&#x27;m not sure I have an anxious attachment style. Is this still for me?</summary><p>If you relate to overthinking, fear of abandonment or people-pleasing in relationships, you'll likely find it useful. Not sure? Start with the free <a href="#isca"><em>Attachment Style Quiz + 7-Day Calm Plan</em></a>. It's a self-reflection tool, not a diagnosis.</p></details><details><summary>I&#x27;m in a relationship. Will this help?</summary><p>Yes. Most tools work whether you're single or partnered, and there's a section on stepping out of the pursue-withdraw cycle together.</p></details><details><summary>Is this therapy?</summary><p>No. It's an educational workbook based on published research. It doesn't diagnose or treat any condition. Chapter 10 explains when and how to find a licensed therapist.</p></details><details><summary>How much time does it take?</summary><p>About 10-15 minutes a day for 30 days. You can go slower; there's no streak to lose.</p></details><details><summary>Is it written only for women?</summary><p>It was written with women aged 25-45 in mind, but the tools work for anyone, in any kind of relationship.</p></details><details><summary>What if it doesn&#x27;t help me?</summary><p>You're covered by the 30-day refund below.</p></details></div>
+</div></section>
+
+<section id="guarantee" style="padding-top:0"><div class="narrow"><div class="guar">
+ <div class="seal">30<small>days</small></div>
+ <div><h3>30-day, no-questions-asked refund</h3><p>Read it, try the first week of the plan, and if it isn&#x27;t helpful, just reply to your receipt email within 30 days of purchase and you&#x27;ll get a full refund. No hoops.</p></div>
+</div></div></section>
+
+<section class="final" id="comprar"><div class="wrap">
+ <img src="assets/cover.webp" width="560" height="896" alt="Anxious to Secure cover"  decoding="async">
+ <h2 style="max-width:18em">Calmer, safer love starts with one small step a day.</h2>
+ <div class="price"><span class="old" aria-label="Regular price">$24</span><span class="new">$17</span><span class="lbl">launch price</span></div>
+ <a class="btn" href="https://pay.kiwify.com/9vM9vNq">Yes, I want calmer, safer love <span class="arr" aria-hidden="true">&rarr;</span></a>
+ <p class="trust"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Instant PDF download · 30-day money-back guarantee</p>
+ <p class="meta">Launch price. After the launch window, the price returns to $24.</p>
+</div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+ <p><strong>Educational, not therapy.</strong> <em>Anxious to Secure</em> is for educational purposes only and is not a substitute for professional diagnosis, treatment or therapy. Results vary. <strong>In crisis (US): call or text 988.</strong> If you are experiencing domestic violence, call 1-800-799-7233. Outside the US: <a href="https://findahelpline.com" rel="noopener">findahelpline.com</a>.</p>
+ <p>&copy; 2026 Softly Secure. All rights reserved. · <a href="https://www.youtube.com/channel/UCUkmQNmu-uAmMQLk4WdnOjA" rel="noopener">YouTube</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Unbreakable Mind: a 90-day Stoic system for discipline | Unbreakable Stoa</title>
+<meta name="description" content="A 90-day Stoic system for discipline, calm and self-control: one clear action a day, built on Marcus Aurelius, Seneca and Epictetus and on modern habit research.">
+<meta name="theme-color" content="#0E0E10">
+<meta property="og:type" content="product">
+<meta property="og:title" content="The Unbreakable Mind: A 90-Day Stoic System for Discipline, Calm and Self-Control">
+<meta property="og:description" content="A 90-day Stoic system for discipline, calm and self-control: one clear action a day, built on Marcus Aurelius, Seneca and Epictetus and on modern habit research.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:site_name" content="Unbreakable Stoa">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/avatar.webp">
+<link rel="preload" href="assets/mockup.webp" as="image">
+<style>
+@font-face{font-family:'Cinzel';src:url(assets/fonts/Cinzel.woff) format('woff');font-style:normal;font-weight:400 900;font-display:swap}
+@font-face{font-family:'Cormorant';src:url(assets/fonts/Cormorant.woff) format('woff');font-style:normal;font-weight:300 700;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(assets/fonts/EBGaramond.woff) format('woff');font-style:normal;font-weight:400 800;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(assets/fonts/EBGaramond-Italic.woff) format('woff');font-style:italic;font-weight:400 800;font-display:swap}
+:root{
+  --bg:#0E0E10; --bg2:#151518; --card:#18181C; --ink:#E8E2D6; --muted:#A9A296; --line:#2C2A26;
+  --accent:#C9A227; --accent-ink:#0E0E10; --accent2:#C9A227; --soft:#C9A227; --dark:#E8E2D6; --dark-ink:#0E0E10;
+  --radius:2px; --btn-radius:2px; --h-weight:600; --h-track:0.02em; --h-case:uppercase; --shadow:0 30px 60px -30px rgba(0,0,0,.9);
+  --body-size:20px;
+  --head:'Cinzel', 'Trajan Pro', serif; --body:'EB Garamond', Garamond, Georgia, serif;}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:var(--body-size);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:var(--h-weight);letter-spacing:var(--h-track);line-height:1.12;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(2.3rem,5vw,3.9rem)} h2{font-size:clamp(1.75rem,3.4vw,2.6rem)} h3{font-size:1.15rem}
+p{margin:0 0 1em;text-wrap:pretty}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.narrow{width:min(760px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:0 0 1rem}
+section{padding:clamp(64px,9vw,112px) 0}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--accent);color:var(--accent-ink);padding:8px 12px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+/* header */
+.header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:36px;height:36px;border-radius:50%}
+.brand b{font-family:var(--head);font-weight:600;font-size:1.05rem;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:52px;padding:0 30px;border-radius:var(--btn-radius);background:var(--accent);color:var(--accent-ink);font-family:var(--body);font-weight:800;font-size:1.02rem;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,filter .15s ease;box-shadow:var(--shadow)}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.07)}
+.btn.sm{white-space:nowrap;min-height:42px;padding:0 18px;font-size:.88rem!important;box-shadow:none}
+.btn .arr{transition:transform .15s}.btn:hover .arr{transform:translateX(3px)}
+/* hero */
+.hero{padding:clamp(48px,7vw,96px) 0 clamp(56px,8vw,104px)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.lede{font-size:1.18rem;color:var(--muted);max-width:36em}
+.lede strong{color:var(--ink)}
+.price{display:flex;align-items:baseline;gap:14px;margin:28px 0 18px;flex-wrap:wrap}
+.price .old{text-decoration:line-through;color:var(--muted);font-size:1.3rem}
+.price .new{font-family:var(--head);font-size:2.6rem;font-weight:600;line-height:1}
+.price .lbl{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.trust{font-size:.92rem;color:var(--muted);margin-top:16px;display:flex;align-items:center;gap:8px}
+.trust svg{flex:none}
+.meta{font-size:.88rem;color:var(--muted);margin-top:6px}
+.mock{overflow:hidden;box-shadow:var(--shadow);border-radius:var(--radius)}
+/* pain */
+.pains{list-style:none;padding:0;margin:28px 0 34px;display:grid;gap:14px}
+.pains li{display:grid;grid-template-columns:28px 1fr;gap:12px;font-size:1.12rem;align-items:start}
+.pains li:before{content:"";width:10px;height:10px;margin-top:.62em;border-radius:50%;background:var(--soft);justify-self:center}
+.after{font-size:1.15rem;padding-top:28px;border-top:1px solid var(--line)}
+/* chapters */
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.sec-head p{color:var(--muted);margin:0}
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);column-gap:48px}
+.chap{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.chap .num{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding-top:.3em}
+.chap h3{margin:0 0 .2em;font-size:1.15rem;text-transform:none;letter-spacing:0}
+.chap p{margin:0;color:var(--muted);font-size:.98rem}
+/* previews */
+.pages{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:8px}
+.pages figure{margin:0}
+.pages img{border-radius:6px;box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:auto}
+.pages figcaption{font-size:.9rem;color:var(--muted);margin-top:12px}
+.quote{margin:48px auto 0;max-width:720px;padding:34px 40px;border-radius:var(--radius)}
+.quote ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+/* outcomes */
+.outcomes{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;counter-reset:o}
+.outcomes div{padding:22px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:10px}
+.outcomes div:before{counter-increment:o;content:counter(o,decimal-leading-zero);font-family:var(--head);color:var(--accent);font-weight:600}
+.outcomes p{margin:0}
+.note{color:var(--muted);font-style:italic;margin-top:28px}
+/* fit */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:8px}
+.fit>div{padding:32px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+.fit ul{margin:0;padding-left:1.1em;display:grid;gap:10px}
+.fit h3{text-transform:none;letter-spacing:0;font-size:1.3rem}
+/* lead */
+.lead{border-radius:var(--radius);padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:220px 1fr;gap:48px;align-items:center}
+.lead img{border-radius:6px;box-shadow:var(--shadow);transform:rotate(-3deg)}
+.lead form{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.lead input{flex:1 1 240px;min-height:52px;padding:0 18px;border-radius:var(--btn-radius);border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:1rem}
+.lead small{display:block;margin-top:10px;color:var(--muted);font-size:.85rem}
+/* about */
+.about{display:grid;grid-template-columns:140px 1fr;gap:36px;align-items:start}
+.about img{width:140px;height:140px;border-radius:50%;box-shadow:var(--shadow)}
+.yt{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;color:var(--accent);border-bottom:2px solid currentColor;padding-bottom:2px}
+/* faq */
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:700;position:relative;font-size:1.08rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:6px;top:14px;font-size:1.6rem;color:var(--accent);font-weight:400;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-right:30px}
+details a{color:var(--accent)}
+/* guarantee */
+.guar{display:grid;grid-template-columns:96px 1fr;gap:28px;align-items:center;border:1px solid var(--line);border-radius:var(--radius);padding:36px;background:var(--card)}
+.seal{width:96px;height:96px;border-radius:50%;border:2px solid var(--accent);display:grid;place-items:center;text-align:center;font-family:var(--head);color:var(--accent);font-weight:700;line-height:1;font-size:1.7rem}
+.seal small{display:block;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;margin-top:4px}
+.guar h3{text-transform:none;letter-spacing:0;font-size:1.35rem}
+.guar p{margin:0;color:var(--muted)}
+/* final */
+.final{text-align:center}
+.final .wrap{display:grid;justify-items:center}
+.final img{width:min(260px,60vw);margin:0 auto 28px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);border-radius:4px}
+.final .price{justify-content:center}
+.final .old,.final .lbl,.final .trust,.final .meta{color:inherit;opacity:.75}
+.final .trust{justify-content:center}
+.site-foot{padding:44px 0 56px;font-size:.88rem;color:var(--muted);border-top:1px solid var(--line)}
+.site-foot p{max-width:860px}
+.site-foot a{color:var(--accent)}
+.rule{display:none;width:60px;height:1px;background:var(--accent);margin:0 0 22px}
+@media (max-width:900px){
+ .hero .wrap,.sec-head,.lead,.fit{grid-template-columns:1fr}
+ .hero .wrap{gap:36px}.hero .mockcol{order:-1}
+ .chapters,.outcomes{grid-template-columns:1fr}
+ .pages{grid-template-columns:repeat(2,1fr)}
+ .lead img{width:180px;margin:auto}
+}
+@media (max-width:560px){
+ body{font-size:calc(var(--body-size) - 1px)}
+ .header .btn{padding:0 14px;font-size:.78rem!important;letter-spacing:.06em}.brand b{font-size:.92rem;overflow:hidden;text-overflow:ellipsis}
+ .t-stoa .brand b{font-size:.8rem}
+ .chap{grid-template-columns:1fr;gap:4px}
+ .about{grid-template-columns:1fr}.about img{width:104px;height:104px}
+ .guar{grid-template-columns:1fr;padding:26px}
+ .quote{padding:24px}
+ .btn{width:100%}.header .btn{width:auto}
+ .pages{gap:14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+  body{background-image:radial-gradient(900px 500px at 80% -10%,rgba(201,162,39,.10),transparent 60%)}
+  h1,h2,h3,.btn,.brand b,.eyebrow,.chap .num{font-family:var(--head)}
+  h1 em,h2 em{font-style:normal;color:var(--accent)}
+  h1{font-size:clamp(2rem,4.2vw,3.3rem)!important;line-height:1.12!important}
+  h2{font-size:clamp(1.55rem,3vw,2.3rem)!important}
+  .eyebrow{color:var(--accent);letter-spacing:.28em}
+  .btn{letter-spacing:.12em;font-size:.86rem!important;text-transform:uppercase}
+  .sec-alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .rule{display:block}
+  .chap{border-top:1px solid #3a3426}
+  .chap .num{color:var(--accent);letter-spacing:.18em}
+  .quote{background:transparent;border:1px solid #3a3426;font-family:'Cormorant',serif}
+  .quote li:first-child{font-size:1.65rem;line-height:1.3;font-style:italic}
+  .quote h3{display:none}
+  .final{background:#08080A;border-top:1px solid #3a3426}
+  .lead{background:#141416;border:1px solid #3a3426}
+  .price .new{color:var(--accent)}
+  .header{background:rgba(14,14,16,.86)!important}
+  .card,.fit>div,.guar{background:var(--card)}
+  .lede{font-family:'Cormorant',serif;font-size:1.4rem!important;line-height:1.45!important}
+  .site-foot .q{font-style:italic;color:var(--ink)}
+ </style>
+</head>
+<body class="t-stoa">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap">
+ <a class="brand" href="#top"><img src="assets/avatar.webp" alt="" width="36" height="36"><b>Unbreakable Stoa</b></a>
+ <a class="btn sm" href="https://pay.kiwify.com/VGQXYtb">Get the book</a>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+ <div>
+  <span class="rule"></span>
+  <p class="eyebrow">A 90-day Stoic system · ~100 pages</p>
+  <h1>Stop waiting to feel motivated. <em>Build a mind that doesn't break.</em></h1>
+  <p class="lede"><strong><em>The Unbreakable Mind</em></strong> is a 90-day Stoic system for discipline, calm and self-control: one clear action a day, built on the original words of Marcus Aurelius, Seneca and Epictetus and on modern habit research. No fluff, no hype.</p>
+  <div class="price"><span class="old" aria-label="Regular price">$19</span><span class="new">$14</span><span class="lbl">launch price</span></div>
+  <a class="btn" href="https://pay.kiwify.com/VGQXYtb">Get The Unbreakable Mind: $14 <span class="arr" aria-hidden="true">&rarr;</span></a>
+  <p class="trust"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Instant PDF download · 30-day money-back guarantee</p>
+  <p class="meta">PDF · about 100 pages · designed to read on phone or print at home</p>
+ </div>
+ <div class="mockcol"><img src="assets/mockup.webp" width="1100" height="825" alt="The Unbreakable Mind ebook mockup" class=mock fetchpriority=high decoding="async"></div>
+</div></section>
+
+<section class="sec-alt" id="you"><div class="narrow">
+ <span class="rule"></span><p class="eyebrow">Is this you?</p>
+ <h2>Sound familiar?</h2>
+ <ul class="pains"><li>You plan to change &quot;on Monday,&quot; and Monday never sticks.</li><li>You lose hours to your phone and hate yourself a little afterwards.</li><li>Small things set you off, and the anger ruins the whole evening.</li><li>You care far too much about what people think.</li><li>You&#x27;ve watched dozens of Stoicism videos and can quote Marcus Aurelius, but your days look the same.</li></ul>
+ <p class="after">You don't need more motivation or more quotes. You need a <strong>system</strong>.</p>
+</div></section>
+
+<section id="inside"><div class="wrap">
+ <div class="sec-head"><div><span class="rule"></span><p class="eyebrow">The Unbreakable Mind</p><h2>What&#x27;s inside</h2></div><p><strong>Real quotes, real sources.</strong> Every long quotation comes from a public-domain translation (Long, Gummere, Stewart) and is cited to the exact book, letter or chapter. <strong>Real science, honestly reported.</strong> Studies are cited with authors and years, including their limits. <strong>A system, not a sermon.</strong> Ninety days, one line a day, with trackers and checklists.</p></div>
+ <div class="chapters"><div class="chap"><span class="num">Ch. I</span><div><h3>Why You Feel Weak (and Why It&#x27;s Not Your Fault)</h3><p>Dopamine, comfort and the untrained mind</p></div></div><div class="chap"><span class="num">Ch. II</span><div><h3>The Stoic Operating System</h3><p>Dichotomy of control, virtue, Epictetus&#x27; three disciplines</p></div></div><div class="chap"><span class="num">Ch. III</span><div><h3>Master Your Mornings</h3><p>The Unbreakable Morning and premeditatio malorum</p></div></div><div class="chap"><span class="num">Ch. IV</span><div><h3>Kill the Comfort Addiction</h3><p>Voluntary discomfort menu and the Stoic dopamine reset</p></div></div><div class="chap"><span class="num">Ch. V</span><div><h3>Discipline Without Motivation</h3><p>What habit science actually says (66 days, not 21) and five rules</p></div></div><div class="chap"><span class="num">Ch. VI</span><div><h3>Emotional Armor</h3><p>Anger, offense and anxiety protocols</p></div></div><div class="chap"><span class="num">Ch. VII</span><div><h3>Stop Seeking Validation</h3><p>Approval, silence and the 7-day detox</p></div></div><div class="chap"><span class="num">Ch. VIII</span><div><h3>The Evening Review</h3><p>Seneca&#x27;s nightly practice, step by step</p></div></div><div class="chap"><span class="num">Ch. IX</span><div><h3>Memento Mori</h3><p>Time, death and the life calendar</p></div></div><div class="chap"><span class="num">Ch. X</span><div><h3>The 90-Day Plan</h3><p>Three 30-day phases with one action per day, plus phase reviews</p></div></div><div class="chap"><span class="num">Bonus</span><div><h3>Quotations &amp; Tracker</h3><p>50 essential Stoic quotations with exact sources · printable 90-day tracker, daily sheet and weekly review · FAQ, one-page toolkit, full references</p></div></div></div>
+</div></section>
+
+<section class="sec-alt" id="preview"><div class="wrap">
+ <div class="sec-head"><div><span class="rule"></span><p class="eyebrow">Preview</p><h2>A look inside</h2></div><p>Real pages from the PDF. Read on your phone, tablet or computer, or print at home.</p></div>
+ <div class="pages"><figure><img src="assets/page1.webp" width="520" height="780" alt="Interior page preview: Ten chapters, one discipline each"  decoding="async"><figcaption>Ten chapters, one discipline each</figcaption></figure><figure><img src="assets/page2.webp" width="520" height="780" alt="Interior page preview: The Unbreakable Morning, step by step"  decoding="async"><figcaption>The Unbreakable Morning, step by step</figcaption></figure><figure><img src="assets/page3.webp" width="520" height="780" alt="Interior page preview: 50 Stoic quotations with exact sources"  decoding="async"><figcaption>50 Stoic quotations with exact sources</figcaption></figure><figure><img src="assets/page4.webp" width="520" height="780" alt="Interior page preview: Printable 90-day tracker"  decoding="async"><figcaption>Printable 90-day tracker</figcaption></figure></div>
+ <div class="quote"><h3>Be like the promontory</h3><ul><li>"Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it."</li><li><b>Marcus Aurelius</b>, Meditations IV.49 (trans. George Long)</li></ul></div>
+</div></section>
+
+<section id="outcomes"><div class="wrap">
+ <div class="sec-head"><div><span class="rule"></span><p class="eyebrow">Outcomes</p><h2>What you&#x27;ll be able to do after 90 days</h2></div><p></p></div>
+ <div class="outcomes"><div><p><strong>Start your day on purpose</strong> with a 10–20 minute Stoic morning routine that survives bad nights.</p></div><div><p><strong>Sort any worry in five minutes</strong> with the dichotomy-of-control drill.</p></div><div><p><strong>Break the comfort reflex</strong> through a step-by-step menu of voluntary discomfort (start easy, progress safely).</p></div><div><p><strong>Take back your attention</strong> with a practical &quot;dopamine reset&quot; built on friction and environment, not willpower.</p></div><div><p><strong>Keep habits going without motivation,</strong> using tiny minimums, if–then plans and the &quot;never miss twice&quot; rule.</p></div><div><p><strong>Cool down anger</strong> with Seneca&#x27;s remedy of delay and the STOP-3 protocol.</p></div><div><p><strong>Stop chasing approval</strong> with a 7-day validation detox based on Epictetus.</p></div><div><p><strong>Close every day honestly</strong> with Seneca&#x27;s evening review.</p></div><div><p><strong>Use your time like it&#x27;s limited,</strong> because it is.</p></div></div>
+ <p class="note">Results depend on what you put in. This is a training system, not a promise or a therapy.</p>
+ <div class="fit" style="margin-top:56px">
+  <div><h3>This is for you if…</h3><ul><li>Men (and anyone else) who want more discipline, calm and self-control.</li><li>Beginners to Stoicism who want practice, not academic theory.</li><li>People who&#x27;ve tried motivation and want structure.</li><li>Busy people: the daily core takes about 20–30 minutes.</li></ul></div>
+  <div><h3>This is not for you if…</h3><ul><li>Anyone looking for a quick fix or overnight change.</li><li>Readers who want a scholarly history of Stoic philosophy.</li><li>Anyone in crisis or needing treatment for depression, anxiety or addiction. Please see a professional first. This book can sit alongside that help, but it can't replace it.</li></ul></div>
+ </div>
+ <p style="margin-top:40px"><a class="btn" href="https://pay.kiwify.com/VGQXYtb">Get The Unbreakable Mind: $14 <span class="arr" aria-hidden="true">&rarr;</span></a></p>
+</div></section>
+
+<section id="isca" style="padding-top:0"><div class="wrap"><div class="lead">
+ <img src="assets/lead.webp" width="440" height="660" alt="The 30-Day Stoic Discipline Challenge cover"  decoding="async">
+ <div>
+  <p class="eyebrow">Free · start here</p>
+  <h2>The 30-Day Stoic Discipline Challenge</h2>
+  <p>Not ready for the full system? Start with the free 30-day challenge. <em>The Unbreakable Mind</em> is the full 90-day system.</p>
+  <!-- TODO: conectar ao Payhip / ferramenta de e-mail (substituir action) -->
+  <a class="btn" href="assets/free-guide.pdf" download>Send me the free challenge</a>
+  <small>Free PDF · instant download · no email needed.</small>
+ </div>
+</div></div></section>
+
+<section class="sec-alt" id="about"><div class="narrow about">
+ <img src="assets/avatar.webp" width="280" height="280" alt="Unbreakable Stoa channel logo"  decoding="async">
+ <div><p class="eyebrow">About the channel</p><h2>From Unbreakable Stoa</h2><p>Unbreakable Stoa is a channel about Stoic philosophy as daily practice: ancient wisdom, modern discipline. The book is built on the original words of Marcus Aurelius, Seneca and Epictetus, in public-domain translations, and on modern habit research cited with authors and years.</p>
+ <a class="yt" href="https://www.youtube.com/@UnbreakableStoa" target="_blank" rel="noopener"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><rect width="22" height="16" rx="4" fill="currentColor"/><path d="M9 4.5v7l6-3.5z" fill="var(--bg)"/></svg>Watch Unbreakable Stoa on YouTube</a></div>
+</div></section>
+
+<section id="faq"><div class="narrow">
+ <span class="rule"></span><p class="eyebrow">Questions</p><h2>Frequently asked</h2>
+ <div style="margin-top:28px"><details><summary>I&#x27;m new to Stoicism. Will I understand it?</summary><p>Yes. Everything is explained in plain English, and the old translations are introduced in context.</p></details><details><summary>How much time does it take each day?</summary><p>About 20–30 minutes in total: a short morning routine, your core habit, and a 5–10 minute evening review. Some days have an extra 1–30 minute action.</p></details><details><summary>Do I have to do cold showers or fasting?</summary><p>No. Every physical challenge is optional and comes with safety notes. Swap in another item from the menu.</p></details><details><summary>Is it religious?</summary><p>No. The ancient Stoics mention "the gods," and you'll see that in the quotes, but the practices work for anyone.</p></details><details><summary>Is it a physical book?</summary><p>It's a digital PDF that you can print. A printed journal version may come later.</p></details><details><summary>What if I fall off the plan?</summary><p>Chapter 10 has a Restart Protocol. You pick up where you stopped. Nothing is lost.</p></details><details><summary>Is there a free version?</summary><p>Yes: <a href="#isca"><em>The 30-Day Stoic Discipline Challenge</em></a> is free. <em>The Unbreakable Mind</em> is the full 90-day system.</p></details></div>
+</div></section>
+
+<section id="guarantee" style="padding-top:0"><div class="narrow"><div class="guar">
+ <div class="seal">30<small>days</small></div>
+ <div><h3>30-day, no-questions refund</h3><p>If you read the book, try the system, and don&#x27;t think it was worth the price, email us within 30 days of purchase and we&#x27;ll refund you in full. No forms, no hard feelings.</p></div>
+</div></div></section>
+
+<section class="final" id="comprar"><div class="wrap">
+ <img src="assets/cover.webp" width="560" height="896" alt="The Unbreakable Mind cover"  decoding="async">
+ <h2 style="max-width:18em">Ninety days. One Stoic practice a day.</h2>
+ <div class="price"><span class="old" aria-label="Regular price">$19</span><span class="new">$14</span><span class="lbl">launch price</span></div>
+ <a class="btn" href="https://pay.kiwify.com/VGQXYtb">Get The Unbreakable Mind: $14 <span class="arr" aria-hidden="true">&rarr;</span></a>
+ <p class="trust"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Instant PDF download · 30-day money-back guarantee</p>
+ <p class="meta">Launch price. After the launch window: $19.</p>
+</div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+ <p><span class="q">"Men are disturbed not by the things which happen, but by the opinions about the things."</span> Epictetus, Enchiridion 5 (trans. George Long) · <span class="q">"We suffer more often in imagination than in reality."</span> Seneca, Letter 13 (trans. R. M. Gummere). Quotations from public-domain translations. This book is a training system, not therapy or medical advice.</p>
+ <p>&copy; 2026 Unbreakable Stoa. All rights reserved. · <a href="https://www.youtube.com/@UnbreakableStoa" rel="noopener">YouTube</a></p>
+</div></footer>
+</body>
+</html>
